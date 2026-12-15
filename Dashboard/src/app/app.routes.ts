@@ -5,6 +5,9 @@ import { AddnewuserComponent } from './Pages/addnewuser/addnewuser.component';
 import { LayoutComponent } from './Layout/layout.component';
 import { OverviewComponent } from './overview/overview.component';
 import { DetailsComponent } from './details/details.component';
+import { ProfileComponent } from './profile/profile.component';
+import { ProjectComponent } from './project/project.component';
+import { HelpSComponent } from './help-s/help-s.component';
 
 // import { OverviewComponent } from './overview/overview.component';
 // import { DetailsComponent } from './details/details.component';
@@ -15,29 +18,38 @@ export const routes: Routes = [
 
     {
         path: '', component: LayoutComponent,
-    
-    children: [
+
+        children: [
 
             //  { path: '', component: OverviewComponent },
             // { path: 'details', component: DetailsComponent },
-         
-    {
-        path: 'settings', component: SettingsComponent
-    },
 
-    {
-        path: 'worksspace', component: WorksspaceComponent
-    },
+            {
+                path: 'settings', component: SettingsComponent
+            },
 
-    {
-        path: 'addnewuser', component: AddnewuserComponent
-    },
-      {
-        path: '', component: OverviewComponent, pathMatch:'full'
-    },
-    {
-        path: 'details', component: DetailsComponent
-    }
+            {
+                path: 'worksspace', component: WorksspaceComponent
+            },
+
+            {
+                path: 'addnewuser', component: AddnewuserComponent
+            },
+            {
+                path: '', component: OverviewComponent, pathMatch: 'full'
+            },
+            {
+                path: 'details', component: DetailsComponent
+            },
+            {
+                path: 'profile', component: ProfileComponent
+            },
+            {
+                path: 'project', component: ProjectComponent
+            },
+            {
+                path: 'help-s', component: HelpSComponent
+            }
 
         ]
     }
