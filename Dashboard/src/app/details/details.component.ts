@@ -8,16 +8,70 @@ import { MatInputModule } from '@angular/material/input';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatButtonModule } from '@angular/material/button';
 import { SelectionModel } from '@angular/cdk/collections';
+import { FormsModule } from '@angular/forms';
 
+type FilterName = 'Status' | 'Region' | 'Costs';
 
 @Component({
   selector: 'app-details',
   standalone: true,
-  imports: [MatTableModule, MatPaginatorModule, MatCheckboxModule, MatIconModule, CommonModule, MatInputModule, MatFormFieldModule, MatButtonModule],
+  imports: [MatTableModule, MatPaginatorModule, MatCheckboxModule,FormsModule, MatIconModule, CommonModule, MatInputModule, MatFormFieldModule, MatButtonModule],
   templateUrl: './details.component.html',
   styleUrl: './details.component.scss'
 })
 export class DetailsComponent implements AfterViewInit {
+
+
+  selectedFilter: FilterName | null = null;
+
+  draftValue = '';
+
+  activeFilters: {
+    Status: string;
+    Region: string;
+    Costs: string;
+  } = {
+    Status: '',
+    Region: '',
+    Costs: ''
+  };
+
+  filterOptions: Record<FilterName, string[]> = {
+    Status: ['Active', 'Inactive', 'Pending'],
+    Region: ['US-West', 'US-East', 'EU-West', 'Asia'],
+    Costs: ['Low', 'Medium', 'High']
+  };
+
+  openFilter(filter: FilterName): void {
+    this.selectedFilter = filter;
+    this.draftValue = this.activeFilters[filter];
+  }
+
+  applyOverviewFilter(): void {
+    if (!this.selectedFilter || !this.draftValue) {
+      return;
+    }
+
+    this.activeFilters[this.selectedFilter] = this.draftValue;
+    this.selectedFilter = null;
+    this.draftValue = '';
+  }
+
+  removeFilter(filter: FilterName): void {
+    this.activeFilters[filter] = '';
+  }
+
+  clearFilters(): void {
+    this.activeFilters = {
+      Status: '',
+      Region: '',
+      Costs: ''
+    };
+
+    this.selectedFilter = null;
+    this.draftValue = '';
+  }
+
 
   displayedColumns: string[] = ['select', 'owner', 'status', 'costs', 'region', 'stability', 'lastEdited'];
   dataSource = new MatTableDataSource<PeriodicElement>(ELEMENT_DATA);
@@ -64,8 +118,8 @@ export class DetailsComponent implements AfterViewInit {
   }
 
 
-
 }
+
 
 export interface PeriodicElement {
   owner: string;
