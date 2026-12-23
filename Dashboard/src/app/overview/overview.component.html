@@ -132,9 +132,9 @@
 
                     <mat-date-range-input [rangePicker]="picker">
 
-                        <input matStartDate placeholder="Start date" [(ngModel)]="startDate">
+                        <input matStartDate placeholder="Start date" [(ngModel)]="startDate" (dateChange)="updateGraph()">
 
-                        <input matEndDate placeholder="End date" [(ngModel)]="endDate">
+                        <input matEndDate placeholder="End date" [(ngModel)]="endDate" (dateChange)="updateGraph()">
 
                     </mat-date-range-input>
 
@@ -152,7 +152,7 @@
 
                     <mat-label>Period</mat-label>
 
-                    <mat-select [(ngModel)]="selectedPeriod">
+                    <mat-select [(ngModel)]="selectedPeriod" (selectionChange)="updateGraph()">
 
                         <mat-option *ngFor="let period of periods" [value]="period.value">
 
@@ -172,7 +172,7 @@
 
                         <mat-label>Categories</mat-label>
 
-                        <mat-select multiple [(ngModel)]="selectedCategories">
+                        <mat-select multiple [(ngModel)]="selectedCategories" (selectionChange)="updateGraph()">
 
                             <!-- Selected Value -->
                             <mat-select-trigger>

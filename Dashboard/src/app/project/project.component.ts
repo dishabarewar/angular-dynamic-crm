@@ -35,17 +35,38 @@ export class ProjectComponent implements OnInit {
 
   }
 
+  // openForm() {
+
+  //   const dialogRef = this.dialog.open(AddFormComponent, {
+  //     width: '900px',
+  //     height: '550px'
+  //   });
+
+
+  //   dialogRef.afterClosed().subscribe((result: boolean) => {
+
+  //     // Step 3: Reload projects after saving
+  //     if (result === true) {
+  //       this.loadProjects();
+  //     }
+
+  //   });
+
+  // }
+
   openForm() {
 
     const dialogRef = this.dialog.open(AddFormComponent, {
       width: '900px',
-      height: '550px'
+      maxWidth: '95vw',
+      height: '550px',
+      maxHeight: '90vh',
+      panelClass: 'project-dialog',
+      autoFocus: false
     });
-
 
     dialogRef.afterClosed().subscribe((result: boolean) => {
 
-      // Step 3: Reload projects after saving
       if (result === true) {
         this.loadProjects();
       }
@@ -53,11 +74,32 @@ export class ProjectComponent implements OnInit {
     });
 
   }
+  // editProject(project: any) {
+
+  //   const dialogRef = this.dialog.open(AddFormComponent, {
+  //     width: '900px',
+  //     height: '550px',
+  //     data: project
+  //   });
+
+  //   dialogRef.afterClosed().subscribe((result) => {
+
+  //     if (result === true) {
+  //       this.loadProjects();
+  //     }
+
+  //   });
+
+  // }
   editProject(project: any) {
 
     const dialogRef = this.dialog.open(AddFormComponent, {
       width: '900px',
+      maxWidth: '95vw',
       height: '550px',
+      maxHeight: '90vh',
+      panelClass: 'project-dialog',
+      autoFocus: false,
       data: project
     });
 

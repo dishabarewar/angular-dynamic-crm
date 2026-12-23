@@ -21,8 +21,8 @@ export class AddFormComponent {
     description: '',
     category: '',
     status: '',
-    startDate: null,
-    endDate: null,
+    startDate: null as Date | null,
+    endDate: null as Date | null,
     members: ''
   };
 
@@ -50,7 +50,7 @@ export class AddFormComponent {
     }
 
   }
-
+  
   saveProject(form: NgForm) {
 
     if (form.invalid) {

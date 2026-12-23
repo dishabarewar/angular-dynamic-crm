@@ -34,7 +34,8 @@
                     <div class="col-lg-6">
                         <div class="form-group">
                             <label for="status">Status</label>
-                            <select class="form-control" id="status" name="status" [(ngModel)]="project.status" required>
+                            <select class="form-control" id="status" name="status" [(ngModel)]="project.status"
+                                required>
                                 <option value="" disabled selected>Select Status</option>
                                 <option>Active</option>
                                 <option>Inactive</option>
@@ -47,10 +48,9 @@
                 <div class="row">
                     <div class="col-lg-6">
                         <div class="form-group">
-
                             <mat-form-field appearance="outline" class="w-100">
 
-                                <mat-label>Enter a date range</mat-label>
+                                <mat-label>Select Project Date Range</mat-label>
 
                                 <mat-date-range-input [rangePicker]="picker">
 
@@ -69,7 +69,6 @@
                                 </mat-date-range-picker>
 
                             </mat-form-field>
-
                         </div>
                     </div>
                     <div class="col-lg-6">
@@ -82,7 +81,8 @@
 
                 </div>
 
-                <button type="submit" class="btn btn-primary"> {{ isEditMode ? 'Update Project' : 'Save Project' }}</button>
+                <button type="submit" class="btn btn-primary"> {{ isEditMode ? 'Update Project' : 'Save Project'
+                    }}</button>
                 <button type="button" class="btn  btn-danger" id="btn1" (click)="closeform()">Cancel</button>
 
             </form>
