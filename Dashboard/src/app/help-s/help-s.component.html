@@ -1,1 +1,92 @@
-<p>help-s works!</p>
+<div class="container-fluid">
+    <h4 id="heading">Help & Sopport</h4>
+    <p id="para">Find answers or get in touch with our team</p>
+
+
+    <div class="row">
+        <div class="col-lg-12 col-md-12 col-12">
+            <div class="search-box">
+                <mat-icon>search</mat-icon>
+                <input type="text" placeholder="Search for help..." [(ngModel)]="searchText"
+                    (keyup.enter)="saveSearch()">
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Searches -->
+    <div class="recent-searches">
+        <div class="recent-header">
+            <h5>Recent Searches</h5>
+            <span *ngIf="recentSearches.length > 0" (click)="clearSearches()">
+                Clear All
+            </span>
+        </div>
+
+        <!-- Empty History -->
+        <p class="empty-search" *ngIf="recentSearches.length === 0">
+            No recent searches
+        </p>
+        <!-- Saved Searches -->
+        <div class="recent-item" *ngFor="let item of recentSearches">
+            <div (click)="selectSearch(item)">
+                <mat-icon>history</mat-icon>
+                {{ item }}
+            </div>
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class=" col-lg-4 col-md-6 col-12" *ngFor="let item of filteredCards">
+
+            <div class="support-card" (click)="openPage(item)">
+
+                <mat-icon class="doc-icon">{{ item.icon }}</mat-icon>
+
+                <h4>{{ item.title }}</h4>
+
+                <p>{{ item.description }}</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p *ngIf="filteredCards.length === 0">
+        No cards found
+    </p>
+
+    <div class="row">
+        <div class="col-lg-12 col-md-12 col-12">
+            <div class="faq-section">
+
+                <h4>Frequently Asked Questions</h4>
+
+                <div class="faq-item" *ngFor="let item of faqs; let i = index">
+
+                    <div class="faq-question" (click)="toggleFaq(i)">
+
+                        <span>{{ item.question }}</span>
+
+                        <mat-icon>
+                            {{ activeIndex === i
+                            ? 'keyboard_arrow_up'
+                            : 'keyboard_arrow_down' }}
+                        </mat-icon>
+
+                    </div>
+
+                    <div class="faq-answer" *ngIf="activeIndex === i">
+
+                        {{ item.answer }}
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

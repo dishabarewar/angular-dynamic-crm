@@ -5,17 +5,29 @@ import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
 import { ProjectDetailsComponent } from '../project-details/project-details.component';
+import { MatSelectModule } from '@angular/material/select';
+import { MatFormFieldModule } from '@angular/material/form-field';
+import { MatInputModule } from '@angular/material/input';
 
 @Component({
   selector: 'app-project',
   standalone: true,
-  imports: [MatDialogModule, CommonModule, FormsModule, MatButtonModule, ProjectDetailsComponent],
+  imports: [MatDialogModule, CommonModule, FormsModule, MatButtonModule, ProjectDetailsComponent, MatSelectModule, MatFormFieldModule, MatInputModule],
   templateUrl: './project.component.html',
   styleUrl: './project.component.scss'
 })
 export class ProjectComponent implements OnInit {
 
   projects: any[] = [];
+  filteredProjects: any[] = [];
+
+  searchText: string = '';
+
+  selectedStatus: string = '';
+
+  selectedCategory: string = '';
+
+  categories: string[] = [];
 
   constructor(private dialog: MatDialog, @Inject(PLATFORM_ID) private platformId: Object) { }
 
@@ -23,6 +35,7 @@ export class ProjectComponent implements OnInit {
   ngOnInit() {
     this.loadProjects();
   }
+
   loadProjects() {
 
     if (isPlatformBrowser(this.platformId)) {
@@ -31,28 +44,16 @@ export class ProjectComponent implements OnInit {
 
       this.projects = data ? JSON.parse(data) : [];
 
+      // Get unique categories
+      this.categories = [
+        ...new Set(
+          this.projects.map(p => p.category || p.categary).filter(Boolean)
+        )
+      ];
+
+      this.applyFilters();
     }
-
   }
-
-  // openForm() {
-
-  //   const dialogRef = this.dialog.open(AddFormComponent, {
-  //     width: '900px',
-  //     height: '550px'
-  //   });
-
-
-  //   dialogRef.afterClosed().subscribe((result: boolean) => {
-
-  //     // Step 3: Reload projects after saving
-  //     if (result === true) {
-  //       this.loadProjects();
-  //     }
-
-  //   });
-
-  // }
 
   openForm() {
 
@@ -74,23 +75,7 @@ export class ProjectComponent implements OnInit {
     });
 
   }
-  // editProject(project: any) {
 
-  //   const dialogRef = this.dialog.open(AddFormComponent, {
-  //     width: '900px',
-  //     height: '550px',
-  //     data: project
-  //   });
-
-  //   dialogRef.afterClosed().subscribe((result) => {
-
-  //     if (result === true) {
-  //       this.loadProjects();
-  //     }
-
-  //   });
-
-  // }
   editProject(project: any) {
 
     const dialogRef = this.dialog.open(AddFormComponent, {
@@ -127,6 +112,46 @@ export class ProjectComponent implements OnInit {
         this.loadProjects();
       }
     });
+  }
+
+  applyFilters() {
+
+    this.filteredProjects = this.projects.filter(project => {
+
+      // Search by project name
+      const searchMatch = (project.projectName || '')
+        .toLowerCase()
+        .includes(this.searchText.toLowerCase());
+
+      // Filter by status
+      const statusMatch =
+        !this.selectedStatus ||
+        project.status === this.selectedStatus;
+
+      // Filter by category
+      const categoryMatch =
+        !this.selectedCategory ||
+        (project.category || project.categary) === this.selectedCategory;
+
+      return searchMatch && statusMatch && categoryMatch;
+
+    });
+
+    localStorage.setItem(
+      'filteredProjects',
+      JSON.stringify(this.filteredProjects)
+    );
+
+  }
+
+  resetFilters() {
+
+    this.searchText = '';
+    this.selectedStatus = '';
+    this.selectedCategory = '';
+
+    this.applyFilters();
+
   }
 
   updateStatus(project: any, newStatus: string) {

@@ -1,0 +1,173 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12 col-md-12 col-12">
+            <button class="back-btn" (click)="goBack()">
+                ← Back
+            </button>
+        </div>
+    </div>
+    <div class="row">
+        <div class="card">
+            <div class="col-lg-2 col-md-2 col-12">
+                <mat-icon class="icon">menu_book</mat-icon>
+            </div>
+            <div class="col-lg-10 col-md-10 col-12">
+                <h4 class="head">Documentation</h4>
+                <p id="para">Learn to use and manage your workspace.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-12 col-md-12 col-12">
+            <div *ngIf="!selectedCard">
+                <div class="search-box">
+                    <span class="material-icons">
+                        search
+                    </span>
+                    <input type="text" placeholder="Search documentation..." [(ngModel)]="searchText">
+
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <!-- LEFT SIDE : SIX CARDS -->
+
+            <div class="col-lg-8 col-md-12">
+
+                <div class="row g-3">
+
+                    <div class="col-lg-4 col-md-6 col-12" *ngFor="let card of filteredCards">
+
+                        <div class="guide-card">
+
+                            <div class="guide-icon">
+
+                                <span class="material-icons">
+                                    {{ card.icon }}
+                                </span>
+
+                            </div>
+
+                            <div class="guide-info">
+
+                                <h5>{{ card.title }}</h5>
+
+                                <p>{{ card.description }}</p>
+
+                                <!-- AVAILABLE -->
+
+                                <button *ngIf="card.status === 'Available'" class="read-btn" (click)="openGuide(card)">
+                                    Read Guide →
+                                </button>
+
+                                <!-- COMING SOON -->
+
+                                <span *ngIf="card.status === 'Coming Soon'" class="coming-soon">
+                                    Coming Soon
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- NO SEARCH RESULT -->
+
+                <p class="no-result" *ngIf="filteredCards.length === 0">
+                    No documentation found.
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT SIDE : POPULAR ARTICLES -->
+
+            <div class="col-lg-4 col-md-12">
+
+                <div class="popular-card">
+
+                    <h4>
+                        🔥 Popular Articles
+                    </h4>
+
+                    <div class="article" (click)="openGuide(cards[1])">
+                        <span>How to create a new project?</span>
+                        <span>›</span>
+                    </div>
+
+                    <div class="article" (click)="openGuide(cards[1])">
+                        <span>How to update project status?</span>
+                        <span>›</span>
+                    </div>
+
+                    <div class="article" (click)="openGuide(cards[3])">
+                        <span>How to filter projects?</span>
+                        <span>›</span>
+                    </div>
+
+                    <div class="article" (click)="openGuide(cards[1])">
+                        <span>How to manage a project?</span>
+                        <span>›</span>
+                    </div>
+
+                    <div class="article">
+
+                        <span>Where is my project data stored?</span>
+
+                        <span>›</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CARD DETAILS PAGE -->
+
+    <div class="details-page" *ngIf="selectedCard as guide">
+
+        <button class="back-btn" (click)="backToCards()">
+            ← Back to Documentation
+        </button>
+
+        <h2>{{ guide.title }}</h2>
+
+        <p>{{ guide.description }}</p>
+
+        <hr>
+
+        <h4>Step by Step Guide</h4>
+
+        <div class="step-card" *ngFor="
+        let step of guide.content;
+        let i = index
+      ">
+
+            <span class="step-number">
+                {{ i + 1 }}
+            </span>
+
+            <div>
+
+                <h5>Step {{ i + 1 }}</h5>
+
+                <p>{{ step }}</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

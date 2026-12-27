@@ -10,6 +10,9 @@ import { ProjectComponent } from './project/project.component';
 import { HelpSComponent } from './help-s/help-s.component';
 import { AddFormComponent } from './add-form/add-form.component';
 import { ProjectDetailsComponent } from './project-details/project-details.component';
+import { DocumentsComponent } from './documents/documents.component';
+import { SupportComponent } from './support/support.component';
+import { TutorialComponent } from './tutorial/tutorial.component';
 
 // import { OverviewComponent } from './overview/overview.component';
 // import { DetailsComponent } from './details/details.component';
@@ -57,6 +60,15 @@ export const routes: Routes = [
             },
             {
                 path:'project-details', component:ProjectDetailsComponent
+            },
+            {
+                path:'documents', component:DocumentsComponent
+            },
+            {
+                path:'support', component:SupportComponent
+            },
+            {
+                path:'tutorial', component:TutorialComponent
             }
 
         ]

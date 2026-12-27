@@ -1,0 +1,217 @@
+/* Small Mobile Devices (up to 320px) */
+@media screen and (max-width: 320px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+}
+
+/* Medium Mobile Devices (321px to 480px) */
+@media screen and (min-width: 321px) and (max-width: 480px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+}
+
+/* Large Mobile Devices (481px to 767px) */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+}
+
+/* Small Tablets (768px to 1024px) */
+@media screen and (min-width: 765px) and (max-width: 1024px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+}
+
+/* Large Tablets (1025px to 1280px) */
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+}
+
+/* Small Laptops (11 to 13 inches) */
+@media screen and (min-width: 1281px) and (max-width: 1366px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+}
+
+/* Medium Laptops (14 to 15 inches) */
+@media screen and (min-width: 1367px) and (max-width: 1600px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+
+    .card {
+        background-color: #eeecff;
+        text-align: center;
+        padding: 30px;
+        border-radius: 15px;
+    }
+
+    .icon {
+        color: #4034e8;
+        background-color: #aeadf0;
+        padding: 10px;
+        border-radius: 10px;
+        font-size: 45px;
+        width: 80px;
+        height: 65px;
+    }
+
+    .head {
+        margin-top: -78px;
+        margin-right: 330px;
+        font-weight: 600;
+    }
+
+    #para {
+        margin-right: 230px;
+        margin-top: -20;
+    }
+
+}
+
+/* Large Laptops (16 to 17 inches) */
+@media screen and (min-width: 1601px) and (max-width: 1920px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+}
+
+/* Extra Large Screens (18 inches and above) */
+@media screen and (min-width: 1921px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+}
