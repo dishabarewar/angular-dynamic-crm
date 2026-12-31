@@ -1,0 +1,45 @@
+<div class="login-container">
+
+    <div class="login-card">
+
+        <div class="login-header">
+
+            <div class="login-icon">
+                <mat-icon>dashboard</mat-icon>
+            </div>
+
+            <h3>Welcome Back</h3>
+
+            <p>Login to your dashboard</p>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Email</label>
+
+            <input type="email" class="form-control" placeholder="Enter your email" [(ngModel)]="userObj.userEmail">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Password</label>
+
+            <input type="password" class="form-control" placeholder="Enter your password" [(ngModel)]="userObj.password">
+
+        </div>
+
+        <button class="login-btn" (click)="onLogin()" >
+
+            Login
+
+        </button>
+
+        <p class="footer-text">
+            Dynamic CRM Dashboard
+        </p>
+
+    </div>
+
+</div>

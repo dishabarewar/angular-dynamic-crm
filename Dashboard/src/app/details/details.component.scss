@@ -69,6 +69,66 @@
         color: #dc2626;
     }
 
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 15px;
+        margin-top: 10px;
+        padding: 2px 12px;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .clear-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 4px 12px;
+        font-size: 15px;
+        border: none;
+        color: dodgerblue;
+    }
+
+    .clear-btn:hover {
+        background: rgb(224, 215, 215);
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
+    }
+
 }
 
 /* Medium Mobile Devices (321px to 480px) */
@@ -141,6 +201,68 @@
     .unstable {
         color: #dc2626;
     }
+
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        // border-style:dashed;
+        padding: 2px 12px;
+        // border-color: #757a78;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .clear-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 4px 12px;
+        font-size: 15px;
+        border: none;
+        color: dodgerblue;
+    }
+
+    .clear-btn:hover {
+        background: whitesmoke;
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
+    }
+
 }
 
 /* Large Mobile Devices (481px to 767px) */
@@ -213,6 +335,68 @@
     .unstable {
         color: #dc2626;
     }
+
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        // border-style:dashed;
+        padding: 2px 12px;
+        // border-color: #757a78;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .clear-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 4px 12px;
+        font-size: 15px;
+        border: none;
+        color: dodgerblue;
+    }
+
+    .clear-btn:hover {
+        background: whitesmoke;
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
+    }
+
 }
 
 /* Small Tablets (768px to 1024px) */
@@ -282,6 +466,73 @@
 
     .unstable {
         color: #dc2626;
+    }
+
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        // border-style:dashed;
+        padding: 2px 12px;
+        // border-color: #757a78;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .clear-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 4px 12px;
+        font-size: 15px;
+        border: none;
+        color: dodgerblue;
+    }
+
+    .clear-btn:hover {
+        background: whitesmoke;
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 300px;
+        height: 400px;
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
     }
 
 }
@@ -355,6 +606,68 @@
     .unstable {
         color: #dc2626;
     }
+
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        // border-style:dashed;
+        padding: 2px 12px;
+        // border-color: #757a78;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .clear-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 4px 12px;
+        font-size: 15px;
+        border: none;
+        color: dodgerblue;
+    }
+
+    .clear-btn:hover {
+        background: whitesmoke;
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
+    }
+
 
 }
 
@@ -461,6 +774,67 @@
         background-color: #f0eff3;
     }
 
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        // border-style:dashed;
+        padding: 2px 12px;
+        // border-color: #757a78;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .clear-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 4px 12px;
+        font-size: 15px;
+        border: none;
+        color: dodgerblue;
+    }
+
+    .clear-btn:hover {
+        background: whitesmoke;
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
+    }
+
 }
 
 /* Medium Laptops (14 to 15 inches) */
@@ -472,9 +846,7 @@
         font-family: sans-serif;
     }
 
-    // table {
-    //     width: 100%;
-    // }
+
     .card {
         border: 1px solid #333;
         overflow: hidden;
@@ -539,8 +911,8 @@
         font-size: 14px;
         margin-top: 30px;
         margin-left: 20px;
-       
-        
+
+
     }
 
     .selection-toolbar {
@@ -570,7 +942,130 @@
     .selected-row {
         background-color: #f0eff3;
     }
+
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        // border-style:dashed;
+        padding: 2px 12px;
+        // border-color: #757a78;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .clear-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 4px 12px;
+        font-size: 15px;
+        border: none;
+        color: dodgerblue;
+    }
+
+    .clear-btn:hover {
+        background: whitesmoke;
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .view-container {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: -28px;
+        margin-right: 20px;
+        position: relative;
+    }
+
+    .view-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 2px 10px;
+        border: 1px solid rgb(65, 64, 64);
+
+        mat-icon {
+            font-size: 20px;
+            padding-top: 6px;
+        }
+
+    }
+
+    .view-popup {
+        position: absolute;
+        top: 45px;
+        right: 0;
+
+        width: 260px;
+        background: #ebebf0;
+        border: 1px solid #d1d5db;
+        border-radius: 16px;
+
+        padding: 15px;
+        box-shadow: 0 4px 12px #00000020;
+        z-index: 100;
+
+        h4 {
+            font-size: 18px;
+            font-weight: 500;
+        }
+    }
+
+    #hr {
+        border: 1px solid rgb(30, 29, 29);
+    }
+
+    .view-options {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .view-options label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        font-size: 20px;
+    }
 }
+
+
 
 /* Large Laptops (16 to 17 inches) */
 @media screen and (min-width: 1601px) and (max-width: 1920px) {
@@ -642,6 +1137,54 @@
     .unstable {
         color: #dc2626;
     }
+
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        // border-style:dashed;
+        padding: 2px 12px;
+        // border-color: #757a78;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
+    }
+
 
 }
 
@@ -715,5 +1258,67 @@
     .unstable {
         color: #dc2626;
     }
+
+    .filter-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        // border-style:dashed;
+        padding: 2px 12px;
+        // border-color: #757a78;
+        border: 1px dashed rgb(162, 159, 159);
+    }
+
+    .clear-btn {
+        background-color: white;
+        border-radius: 6px;
+        margin-left: 10px;
+        padding: 4px 12px;
+        font-size: 15px;
+        border: none;
+        color: dodgerblue;
+    }
+
+    .clear-btn:hover {
+        background: rgb(237, 231, 231);
+    }
+
+    .filter-popup {
+        background-color: white;
+        width: 260px;
+        border-radius: 8px;
+        margin-top: 20px;
+        margin-left: 10px;
+        border: 1px solid gray;
+        padding: 10px;
+        box-shadow: 0 2px 10px #00000012;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+        }
+    }
+
+    .apply-btn {
+        width: 100%;
+        background-color: #7954d8;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .apply-btn:hover {
+        background-color: #5e3aba;
+    }
+
+    .filter-select {
+        width: 100%;
+        padding: 10px;
+    }
+
 
 }

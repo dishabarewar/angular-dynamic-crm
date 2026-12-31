@@ -1,0 +1,46 @@
+<div class="popup-container">
+
+    <div class="popup-header">
+
+        <div>
+            <h2>{{ guide.title }}</h2>
+
+            <p>{{ guide.description }}</p>
+        </div>
+
+        <button class="close-btn" mat-dialog-close>
+            ✕
+        </button>
+
+    </div>
+
+    <hr>
+
+    <h4>Step by Step Guide</h4>
+
+    <div class="step-card" *ngFor="let step of guide.content;
+                 let i = index">
+
+        <span class="step-number">
+            {{ i + 1 }}
+        </span>
+
+        <div>
+            <h5>Step {{ i + 1 }}</h5>
+
+            <p>{{ step }}</p>
+        </div>
+
+    </div>
+
+    <div class="popup-footer">
+
+        <button class="done-btn" mat-dialog-close>
+
+            Done
+
+        </button>
+
+    </div>
+
+</div>

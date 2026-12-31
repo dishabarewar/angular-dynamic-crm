@@ -1,1 +1,396 @@
-<p>profile works!</p>
+<div class="container-fluid profile-container">
+
+    <!-- Page Heading -->
+
+    <div class="row mb-4">
+
+        <div class="col-12">
+
+            <h2>{{ t.myProfile }}</h2>
+            <p class="subtitle">
+                Manage your personal information and account details.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Success Message -->
+
+    <div class="alert alert-success" *ngIf="showMessage">
+
+        <mat-icon>check_circle</mat-icon>
+
+        Profile updated successfully!
+
+    </div>
+
+
+    <!-- Profile Card -->
+
+    <div class="card profile-card">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-8 col-md-8 col-12">
+
+                <div class="profile-header">
+
+                    <div class="profile-avatar">
+
+                        <mat-icon>person</mat-icon>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            {{ profile.fullName || 'Your Name' }}
+                        </h3>
+                        <p>
+                            {{profile.email}}
+                        </p>
+
+        
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-4 col-12 text-end">
+
+                <button class="btn btn-primary edit-btn" type="button" *ngIf="!isEditing" (click)="editProfile()">
+
+                    <mat-icon>edit</mat-icon>
+
+                    Edit Profile
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <hr>
+
+
+        <!-- Profile Form -->
+
+        <form #profileForm="ngForm" (ngSubmit)="saveProfile(profileForm)">
+
+           <h4>{{ t.personalInfo }}</h4>
+            <div class="row mt-4">
+
+                <!-- Full Name -->
+
+                <div class="col-lg-6 col-md-6 col-12 mb-3">
+
+                    <label>Full Name</label>
+
+                    <p *ngIf="!isEditing">
+                        {{ profile.fullName || 'Not Added' }}
+                    </p>
+
+                    <input *ngIf="isEditing" type="text" class="form-control" name="fullName"
+                        [(ngModel)]="profile.fullName" placeholder="Enter full name" required>
+
+                </div>
+
+
+                <!-- Email -->
+
+                <div class="col-lg-6 col-md-6 col-12 mb-3">
+
+                    <label>Email Address</label>
+
+                    <p *ngIf="!isEditing">
+                        {{ profile.email || 'Not Added' }}
+                    </p>
+
+                    <input *ngIf="isEditing" type="email" class="form-control" name="email" [(ngModel)]="profile.email"
+                        placeholder="Enter email" required>
+
+                </div>
+
+
+                <!-- Phone -->
+
+                <div class="col-lg-6 col-md-6 col-12 mb-3">
+
+                    <label>Phone Number</label>
+
+                    <p *ngIf="!isEditing">
+                        {{ profile.phone || 'Not Added' }}
+                    </p>
+
+                    <input *ngIf="isEditing" type="tel" class="form-control" name="phone" [(ngModel)]="profile.phone"
+                        placeholder="Enter phone number" required>
+
+                </div>
+
+
+                <!-- Department -->
+
+                <div class="col-lg-6 col-md-6 col-12 mb-3">
+
+                    <label>Department</label>
+
+                    <p *ngIf="!isEditing">
+                        {{ profile.department || 'Not Added' }}
+                    </p>
+
+                    <input *ngIf="isEditing" type="text" class="form-control" name="department"
+                        [(ngModel)]="profile.department" placeholder="Enter department" required>
+
+                </div>
+
+
+                <!-- Role -->
+
+                <div class="col-lg-6 col-md-6 col-12 mb-3">
+
+                    <label>Role</label>
+
+                    <p *ngIf="!isEditing">
+                        {{ profile.role || 'Not Added' }}
+                    </p>
+
+                    <input *ngIf="isEditing" type="text" class="form-control" name="role" [(ngModel)]="profile.role"
+                        placeholder="Enter role" required>
+
+                </div>
+
+
+                <!-- Address -->
+
+                <div class="col-lg-6 col-md-6 col-12 mb-3">
+
+                    <label>Address</label>
+
+                    <p *ngIf="!isEditing">
+                        {{ profile.address || 'Not Added' }}
+                    </p>
+
+                    <textarea *ngIf="isEditing" class="form-control" name="address" [(ngModel)]="profile.address"
+                        placeholder="Enter address" rows="2" required>
+                    </textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- Save and Cancel Buttons -->
+
+            <div class="action-buttons" *ngIf="isEditing">
+
+                <button type="button" class="btn btn-outline-secondary" (click)="cancelEdit()">
+
+                    Cancel
+
+                </button>
+
+                <button type="submit" class="btn btn-primary">
+
+                    Save Changes
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- Preferences Card -->
+
+    <div class="card preferences-card mt-4">
+
+        <!-- Heading -->
+
+        <div class="preferences-heading">
+
+            <div class="heading-icon">
+
+                <mat-icon>settings</mat-icon>
+
+            </div>
+
+            <div>
+
+               <h4>{{ t.preferences }}</h4>
+                <p>
+                    Customize your dashboard experience
+                </p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+
+        <!-- Success Message -->
+
+        <div class="alert alert-success" *ngIf="preferenceMessage">
+
+            <mat-icon>check_circle</mat-icon>
+
+            Preferences saved successfully!
+
+        </div>
+
+
+        <!-- Dark Mode -->
+
+        <div class="preference-item">
+
+            <div class="preference-info">
+
+                <div class="preference-icon">
+
+                    <mat-icon>dark_mode</mat-icon>
+
+                </div>
+
+                <div>
+
+                    <h5>{{ t.darkMode }}</h5>
+                    <p>Enable dark appearance</p>
+
+                </div>
+
+            </div>
+
+            <mat-slide-toggle color="primary" [ngModel]="preferences.darkMode" (ngModelChange)="applyTheme($event)"
+                aria-label="Dark mode">
+            </mat-slide-toggle>
+
+        </div>
+
+        <hr>
+
+
+        <!-- Notifications -->
+
+        <div class="preference-item">
+
+            <div class="preference-info">
+
+                <div class="preference-icon">
+
+                    <mat-icon>notifications</mat-icon>
+
+                </div>
+
+                <div>
+
+                    <h5>Notifications</h5>
+
+                    <p>Show dashboard notifications</p>
+
+                </div>
+
+            </div>
+
+            <mat-slide-toggle color="primary" [(ngModel)]="preferences.notifications" aria-label="Notifications">
+
+            </mat-slide-toggle>
+
+        </div>
+
+        <hr>
+
+
+        <!-- Email Alerts -->
+
+        <div class="preference-item">
+
+            <div class="preference-info">
+
+                <div class="preference-icon">
+
+                    <mat-icon>mail</mat-icon>
+
+                </div>
+
+                <div>
+
+                    <h5>Email Alerts</h5>
+
+                    <p>Receive important email updates</p>
+
+                </div>
+
+            </div>
+
+            <mat-slide-toggle color="primary" [(ngModel)]="preferences.emailAlerts" aria-label="Email alerts">
+
+            </mat-slide-toggle>
+
+        </div>
+
+        <hr>
+
+
+        <!-- Language -->
+
+        <div class="preference-item">
+
+            <div class="preference-info">
+
+                <div class="preference-icon">
+
+                    <mat-icon>language</mat-icon>
+
+                </div>
+
+                <div>
+
+                    <h5>{{t.language}}</h5>
+
+                    <p>Choose your preferred language</p>
+
+                </div>
+
+            </div>
+
+            <select class="form-select language-select" [ngModel]="preferences.language"
+                (ngModelChange)="changeLanguage($event)" aria-label="Language">
+
+                <option value="English">English</option>
+
+                <option value="Hindi">Hindi</option>
+
+                <option value="Marathi">Marathi</option>
+
+            </select>
+        </div>
+
+        <hr>
+
+
+        <!-- Buttons -->
+
+        <div class="preference-buttons">
+
+            <button type="button" class="btn btn-outline-secondary" (click)="resetPreferences()">
+
+                Reset
+
+            </button>
+
+            <button type="button" class="btn btn-primary" (click)="savePreferences()">
+
+               {{t.save}}
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>

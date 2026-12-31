@@ -13,13 +13,22 @@ import { ProjectDetailsComponent } from './project-details/project-details.compo
 import { DocumentsComponent } from './documents/documents.component';
 import { SupportComponent } from './support/support.component';
 import { TutorialComponent } from './tutorial/tutorial.component';
-
-// import { OverviewComponent } from './overview/overview.component';
-// import { DetailsComponent } from './details/details.component';
-// import { SettingsComponent } from './settings/settings.component';
-
+import { CardguideComponent } from './cardguide/cardguide.component';
+import { LoginComponent } from './login/login.component';
+import { authGuard } from './auth.guard';
+import { ResistrationComponent } from './resistration/resistration.component';
 
 export const routes: Routes = [
+
+    {
+        path: '', redirectTo: 'login', pathMatch: 'full'
+    },
+    {
+        path: 'login', component: LoginComponent
+    },
+    {
+        path: 'resistration', component: ResistrationComponent
+    },
 
     {
         path: '', component: LayoutComponent,
@@ -41,35 +50,39 @@ export const routes: Routes = [
                 path: 'addnewuser', component: AddnewuserComponent
             },
             {
-                path: '', component: OverviewComponent, pathMatch: 'full'
+                path: '', component: OverviewComponent
             },
             {
                 path: 'details', component: DetailsComponent
             },
             {
-                path: 'profile', component: ProfileComponent
+                path: 'profile', component: ProfileComponent, canActivate: [authGuard]
             },
             {
-                path: 'project', component: ProjectComponent
+                path: 'project', component: ProjectComponent, canActivate: [authGuard]
             },
             {
-                path: 'help-s', component: HelpSComponent
+                path: 'help-s', component: HelpSComponent, canActivate: [authGuard]
             },
             {
-                path:'add-form', component:AddFormComponent
+                path: 'add-form', component: AddFormComponent
             },
             {
-                path:'project-details', component:ProjectDetailsComponent
+                path: 'project-details', component: ProjectDetailsComponent
             },
             {
-                path:'documents', component:DocumentsComponent
+                path: 'documents', component: DocumentsComponent
             },
             {
-                path:'support', component:SupportComponent
+                path: 'support', component: SupportComponent
             },
             {
-                path:'tutorial', component:TutorialComponent
-            }
+                path: 'tutorial', component: TutorialComponent
+            },
+            {
+                path: 'cardguide', component: CardguideComponent
+            },
+
 
         ]
     }

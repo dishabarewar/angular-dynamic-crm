@@ -44,6 +44,222 @@
     #para {
         margin-top: -10px;
     }
+
+    .search-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: white;
+        border: 1px solid #ebe8f3;
+        padding: 12px 18px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .search-box .material-icons {
+        color: #6535e8;
+    }
+
+    .search-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 14px;
+        background: transparent;
+    }
+
+
+    // SIX GUIDE CARDS
+
+    .guide-card {
+        display: flex;
+        gap: 12px;
+        background: white;
+        padding: 16px;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        min-height: 140px;
+        box-shadow: 0 3px 10px rgba(65, 40, 120, 0.06);
+        transition: 0.3s;
+    }
+
+    .guide-card:hover {
+        transform: translateY(-4px);
+        border-color: #bda8ff;
+        box-shadow: 0 8px 20px rgba(101, 53, 232, 0.12);
+    }
+
+    .guide-icon {
+        flex-shrink: 0;
+        width: 50px;
+        height: 50px;
+        background: #eee8ff;
+        color: #6635ed;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .guide-icon .material-icons {
+        font-size: 28px;
+    }
+
+    .guide-info h5 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #1d1734;
+        margin-bottom: 7px;
+    }
+
+    .guide-info p {
+        font-size: 12px;
+        color: #77728a;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+
+    // READ GUIDE BUTTON
+
+    .read-btn {
+        border: none;
+        background: transparent;
+        color: #6535e8;
+        padding: 0;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .read-btn:hover {
+        text-decoration: underline;
+    }
+
+
+    // COMING SOON BADGE
+
+    .coming-soon {
+        display: inline-block;
+        background: #eee8ff;
+        color: #6535e8;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    // POPULAR ARTICLES
+
+    .popular-card {
+        background: white;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        padding: 20px;
+        height: 100%;
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+
+    .popular-card h4 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 18px;
+        color: #1d1734;
+    }
+
+    .article {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid #eeeaf5;
+        color: #39334e;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .article:hover {
+        color: #6535e8;
+    }
+
+    .article:last-child {
+        border-bottom: none;
+    }
+
+
+    // DETAILS PAGE
+
+    .details-page {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .back-btn {
+        background: #eee8ff;
+        color: #6535e8;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    .details-page h2 {
+        font-weight: 700;
+        color: #21163d;
+    }
+
+    .details-page hr {
+        margin: 25px 0;
+        border-color: #ddd6ef;
+    }
+
+    .step-card {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        background: #faf8ff;
+        border-radius: 12px;
+        padding: 18px;
+        margin-top: 15px;
+    }
+
+    .step-number {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #6938ef;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .step-card h5 {
+        font-size: 15px;
+        font-weight: 700;
+        margin: 0 0 5px;
+    }
+
+    .step-card p {
+        margin: 0;
+        color: #77728a;
+        font-size: 14px;
+    }
+
+    .no-result {
+        text-align: center;
+        margin-top: 25px;
+        color: #77728a;
+    }
+
 }
 
 /* Medium Mobile Devices (321px to 480px) */
@@ -92,6 +308,221 @@
     #para {
         margin-top: -10px;
     }
+
+    .search-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: white;
+        border: 1px solid #ebe8f3;
+        padding: 12px 18px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .search-box .material-icons {
+        color: #6535e8;
+    }
+
+    .search-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 14px;
+        background: transparent;
+    }
+
+
+    // SIX GUIDE CARDS
+
+    .guide-card {
+        display: flex;
+        gap: 12px;
+        background: white;
+        padding: 16px;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        min-height: 140px;
+        box-shadow: 0 3px 10px rgba(65, 40, 120, 0.06);
+        transition: 0.3s;
+    }
+
+    .guide-card:hover {
+        transform: translateY(-4px);
+        border-color: #bda8ff;
+        box-shadow: 0 8px 20px rgba(101, 53, 232, 0.12);
+    }
+
+    .guide-icon {
+        flex-shrink: 0;
+        width: 50px;
+        height: 50px;
+        background: #eee8ff;
+        color: #6635ed;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .guide-icon .material-icons {
+        font-size: 28px;
+    }
+
+    .guide-info h5 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #1d1734;
+        margin-bottom: 7px;
+    }
+
+    .guide-info p {
+        font-size: 12px;
+        color: #77728a;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+
+    // READ GUIDE BUTTON
+
+    .read-btn {
+        border: none;
+        background: transparent;
+        color: #6535e8;
+        padding: 0;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .read-btn:hover {
+        text-decoration: underline;
+    }
+
+
+    // COMING SOON BADGE
+
+    .coming-soon {
+        display: inline-block;
+        background: #eee8ff;
+        color: #6535e8;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    // POPULAR ARTICLES
+
+    .popular-card {
+        background: white;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        padding: 20px;
+        height: 100%;
+        margin-top: 30px;
+    }
+
+    .popular-card h4 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #1d1734;
+    }
+
+    .article {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid #eeeaf5;
+        color: #39334e;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .article:hover {
+        color: #6535e8;
+    }
+
+    .article:last-child {
+        border-bottom: none;
+    }
+
+
+    // DETAILS PAGE
+
+    .details-page {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .back-btn {
+        background: #eee8ff;
+        color: #6535e8;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    .details-page h2 {
+        font-weight: 700;
+        color: #21163d;
+    }
+
+    .details-page hr {
+        margin: 25px 0;
+        border-color: #ddd6ef;
+    }
+
+    .step-card {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        background: #faf8ff;
+        border-radius: 12px;
+        padding: 18px;
+        margin-top: 15px;
+    }
+
+    .step-number {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #6938ef;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .step-card h5 {
+        font-size: 15px;
+        font-weight: 700;
+        margin: 0 0 5px;
+    }
+
+    .step-card p {
+        margin: 0;
+        color: #77728a;
+        font-size: 14px;
+    }
+
+    .no-result {
+        text-align: center;
+        margin-top: 25px;
+        color: #77728a;
+    }
+
 }
 
 /* Large Mobile Devices (481px to 767px) */
@@ -140,6 +571,221 @@
     #para {
         margin-top: -10px;
     }
+
+    .search-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: white;
+        border: 1px solid #ebe8f3;
+        padding: 12px 18px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .search-box .material-icons {
+        color: #6535e8;
+    }
+
+    .search-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 14px;
+        background: transparent;
+    }
+
+
+    // SIX GUIDE CARDS
+
+    .guide-card {
+        display: flex;
+        gap: 12px;
+        background: white;
+        padding: 16px;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        min-height: 140px;
+        box-shadow: 0 3px 10px rgba(65, 40, 120, 0.06);
+        transition: 0.3s;
+    }
+
+    .guide-card:hover {
+        transform: translateY(-4px);
+        border-color: #bda8ff;
+        box-shadow: 0 8px 20px rgba(101, 53, 232, 0.12);
+    }
+
+    .guide-icon {
+        flex-shrink: 0;
+        width: 50px;
+        height: 50px;
+        background: #eee8ff;
+        color: #6635ed;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .guide-icon .material-icons {
+        font-size: 28px;
+    }
+
+    .guide-info h5 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #1d1734;
+        margin-bottom: 7px;
+    }
+
+    .guide-info p {
+        font-size: 12px;
+        color: #77728a;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+
+    // READ GUIDE BUTTON
+
+    .read-btn {
+        border: none;
+        background: transparent;
+        color: #6535e8;
+        padding: 0;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .read-btn:hover {
+        text-decoration: underline;
+    }
+
+
+    // COMING SOON BADGE
+
+    .coming-soon {
+        display: inline-block;
+        background: #eee8ff;
+        color: #6535e8;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    // POPULAR ARTICLES
+
+    .popular-card {
+        background: white;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        padding: 20px;
+        height: 100%;
+        margin-top: 30px;
+    }
+
+    .popular-card h4 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 18px;
+        color: #1d1734;
+    }
+
+    .article {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid #eeeaf5;
+        color: #39334e;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .article:hover {
+        color: #6535e8;
+    }
+
+    .article:last-child {
+        border-bottom: none;
+    }
+
+
+    // DETAILS PAGE
+
+    .details-page {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .back-btn {
+        background: #eee8ff;
+        color: #6535e8;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    .details-page h2 {
+        font-weight: 700;
+        color: #21163d;
+    }
+
+    .details-page hr {
+        margin: 25px 0;
+        border-color: #ddd6ef;
+    }
+
+    .step-card {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        background: #faf8ff;
+        border-radius: 12px;
+        padding: 18px;
+        margin-top: 15px;
+    }
+
+    .step-number {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #6938ef;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .step-card h5 {
+        font-size: 15px;
+        font-weight: 700;
+        margin: 0 0 5px;
+    }
+
+    .step-card p {
+        margin: 0;
+        color: #77728a;
+        font-size: 14px;
+    }
+
+    .no-result {
+        text-align: center;
+        margin-top: 25px;
+        color: #77728a;
+    }
+
 
 
 }
@@ -192,6 +838,221 @@
         margin-top: -10px;
     }
 
+    .search-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: white;
+        border: 1px solid #ebe8f3;
+        padding: 12px 18px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .search-box .material-icons {
+        color: #6535e8;
+    }
+
+    .search-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 14px;
+        background: transparent;
+    }
+
+
+    // SIX GUIDE CARDS
+
+    .guide-card {
+        display: flex;
+        gap: 12px;
+        background: white;
+        padding: 16px;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        min-height: 140px;
+        box-shadow: 0 3px 10px rgba(65, 40, 120, 0.06);
+        transition: 0.3s;
+    }
+
+    .guide-card:hover {
+        transform: translateY(-4px);
+        border-color: #bda8ff;
+        box-shadow: 0 8px 20px rgba(101, 53, 232, 0.12);
+    }
+
+    .guide-icon {
+        flex-shrink: 0;
+        width: 50px;
+        height: 50px;
+        background: #eee8ff;
+        color: #6635ed;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .guide-icon .material-icons {
+        font-size: 28px;
+    }
+
+    .guide-info h5 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #1d1734;
+        margin-bottom: 7px;
+    }
+
+    .guide-info p {
+        font-size: 12px;
+        color: #77728a;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+
+    // READ GUIDE BUTTON
+
+    .read-btn {
+        border: none;
+        background: transparent;
+        color: #6535e8;
+        padding: 0;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .read-btn:hover {
+        text-decoration: underline;
+    }
+
+
+    // COMING SOON BADGE
+
+    .coming-soon {
+        display: inline-block;
+        background: #eee8ff;
+        color: #6535e8;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    // POPULAR ARTICLES
+
+    .popular-card {
+        background: white;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        padding: 20px;
+        height: 100%;
+        margin-top: 30px;
+    }
+
+    .popular-card h4 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 18px;
+        color: #1d1734;
+    }
+
+    .article {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid #eeeaf5;
+        color: #39334e;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .article:hover {
+        color: #6535e8;
+    }
+
+    .article:last-child {
+        border-bottom: none;
+    }
+
+
+    // DETAILS PAGE
+
+    .details-page {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .back-btn {
+        background: #eee8ff;
+        color: #6535e8;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    .details-page h2 {
+        font-weight: 700;
+        color: #21163d;
+    }
+
+    .details-page hr {
+        margin: 25px 0;
+        border-color: #ddd6ef;
+    }
+
+    .step-card {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        background: #faf8ff;
+        border-radius: 12px;
+        padding: 18px;
+        margin-top: 15px;
+    }
+
+    .step-number {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #6938ef;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .step-card h5 {
+        font-size: 15px;
+        font-weight: 700;
+        margin: 0 0 5px;
+    }
+
+    .step-card p {
+        margin: 0;
+        color: #77728a;
+        font-size: 14px;
+    }
+
+    .no-result {
+        text-align: center;
+        margin-top: 25px;
+        color: #77728a;
+    }
+
+
 }
 
 /* Large Tablets (1025px to 1280px) */
@@ -240,6 +1101,221 @@
     #para {
         margin-right: 280px;
     }
+
+    .search-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: white;
+        border: 1px solid #ebe8f3;
+        padding: 12px 18px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .search-box .material-icons {
+        color: #6535e8;
+    }
+
+    .search-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 14px;
+        background: transparent;
+    }
+
+
+    // SIX GUIDE CARDS
+
+    .guide-card {
+        display: flex;
+        gap: 12px;
+        background: white;
+        padding: 16px;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        min-height: 140px;
+        box-shadow: 0 3px 10px rgba(65, 40, 120, 0.06);
+        transition: 0.3s;
+    }
+
+    .guide-card:hover {
+        transform: translateY(-4px);
+        border-color: #bda8ff;
+        box-shadow: 0 8px 20px rgba(101, 53, 232, 0.12);
+    }
+
+    .guide-icon {
+        flex-shrink: 0;
+        width: 50px;
+        height: 50px;
+        background: #eee8ff;
+        color: #6635ed;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .guide-icon .material-icons {
+        font-size: 28px;
+    }
+
+    .guide-info h5 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #1d1734;
+        margin-bottom: 7px;
+    }
+
+    .guide-info p {
+        font-size: 12px;
+        color: #77728a;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+
+    // READ GUIDE BUTTON
+
+    .read-btn {
+        border: none;
+        background: transparent;
+        color: #6535e8;
+        padding: 0;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .read-btn:hover {
+        text-decoration: underline;
+    }
+
+
+    // COMING SOON BADGE
+
+    .coming-soon {
+        display: inline-block;
+        background: #eee8ff;
+        color: #6535e8;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    // POPULAR ARTICLES
+
+    .popular-card {
+        background: white;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        padding: 20px;
+        height: 100%;
+        margin-top: 30px;
+    }
+
+    .popular-card h4 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 18px;
+        color: #1d1734;
+    }
+
+    .article {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid #eeeaf5;
+        color: #39334e;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .article:hover {
+        color: #6535e8;
+    }
+
+    .article:last-child {
+        border-bottom: none;
+    }
+
+
+    // DETAILS PAGE
+
+    .details-page {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .back-btn {
+        background: #eee8ff;
+        color: #6535e8;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    .details-page h2 {
+        font-weight: 700;
+        color: #21163d;
+    }
+
+    .details-page hr {
+        margin: 25px 0;
+        border-color: #ddd6ef;
+    }
+
+    .step-card {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        background: #faf8ff;
+        border-radius: 12px;
+        padding: 18px;
+        margin-top: 15px;
+    }
+
+    .step-number {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #6938ef;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .step-card h5 {
+        font-size: 15px;
+        font-weight: 700;
+        margin: 0 0 5px;
+    }
+
+    .step-card p {
+        margin: 0;
+        color: #77728a;
+        font-size: 14px;
+    }
+
+    .no-result {
+        text-align: center;
+        margin-top: 25px;
+        color: #77728a;
+    }
+
 }
 
 /* Small Laptops (11 to 13 inches) */
@@ -288,64 +1364,6 @@
     #para {
         margin-right: 280px;
     }
-}
-
-/* Medium Laptops (14 to 15 inches) */
-@media screen and (min-width: 1367px) and (max-width: 1600px) {
-    .back-btn {
-        background-color: transparent;
-        color: #7b2cbf;
-        border: 1px solid #7b2cbf;
-        padding: 8px 18px;
-        border-radius: 8px;
-        cursor: pointer;
-        font-size: 15px;
-        font-weight: 500;
-        margin-bottom: 20px;
-        transition: 0.3s;
-    }
-
-    .back-btn:hover {
-        background-color: #7b2cbf;
-        color: white;
-    }
-
-    .card {
-        background-color: #eeecff;
-        text-align: center;
-        padding: 30px;
-        border-radius: 15px;
-    }
-
-    .icon {
-        color: #4034e8;
-        background-color: #aeadf0;
-        padding: 10px;
-        border-radius: 10px;
-        font-size: 45px;
-        width: 80px;
-        height: 65px;
-    }
-
-    .head {
-        margin-top: -78px;
-        margin-right: 330px;
-        font-weight: 600;
-    }
-
-    #para {
-        margin-right: 230px;
-        margin-top: -20;
-    }
-
-    // .documentation {
-    //     padding: 25px;
-    //     background: #f8f7fc;
-    //     min-height: 100vh;
-    // }
-
-
-    // SEARCH BOX
 
     .search-box {
         display: flex;
@@ -560,28 +1578,279 @@
         color: #77728a;
     }
 
+}
 
-    // RESPONSIVE
-
-    @media (max-width: 768px) {
-
-        .documentation {
-            padding: 12px;
-        }
-
-        .doc-banner {
-            padding: 16px;
-        }
-
-        .doc-banner h2 {
-            font-size: 23px;
-        }
-
-        .popular-card {
-            margin-top: 20px;
-        }
-
+/* Medium Laptops (14 to 15 inches) */
+@media screen and (min-width: 1367px) and (max-width: 1600px) {
+    .back-btn {
+        background-color: transparent;
+        color: #7b2cbf;
+        border: 1px solid #7b2cbf;
+        padding: 8px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        transition: 0.3s;
     }
+
+    .back-btn:hover {
+        background-color: #7b2cbf;
+        color: white;
+    }
+
+    .card {
+        background-color: #eeecff;
+        text-align: center;
+        padding: 30px;
+        border-radius: 15px;
+    }
+
+    .icon {
+        color: #4034e8;
+        background-color: #aeadf0;
+        padding: 10px;
+        border-radius: 10px;
+        font-size: 45px;
+        width: 80px;
+        height: 65px;
+    }
+
+    .head {
+        margin-top: -78px;
+        margin-right: 330px;
+        font-weight: 600;
+    }
+
+    #para {
+        margin-right: 230px;
+        margin-top: -20;
+    }
+
+    // .documentation {
+    //     padding: 25px;
+    //     background: #f8f7fc;
+    //     min-height: 100vh;
+    // }
+
+
+    // SEARCH BOX
+
+    .search-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: white;
+        border: 1px solid #ebe8f3;
+        padding: 12px 18px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .search-box .material-icons {
+        color: #6535e8;
+    }
+
+    .search-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 14px;
+        background: transparent;
+    }
+
+
+    // SIX GUIDE CARDS
+
+    .guide-card {
+        display: flex;
+        gap: 12px;
+        background: white;
+        padding: 16px;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        min-height: 140px;
+        box-shadow: 0 3px 10px rgba(65, 40, 120, 0.06);
+        transition: 0.3s;
+    }
+
+    .guide-card:hover {
+        transform: translateY(-4px);
+        border-color: #bda8ff;
+        box-shadow: 0 8px 20px rgba(101, 53, 232, 0.12);
+    }
+
+    .guide-icon {
+        flex-shrink: 0;
+        width: 50px;
+        height: 50px;
+        background: #eee8ff;
+        color: #6635ed;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .guide-icon .material-icons {
+        font-size: 28px;
+    }
+
+    .guide-info h5 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #1d1734;
+        margin-bottom: 7px;
+    }
+
+    .guide-info p {
+        font-size: 12px;
+        color: #77728a;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+
+    // READ GUIDE BUTTON
+
+    .read-btn {
+        border: none;
+        background: transparent;
+        color: #6535e8;
+        padding: 0;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .read-btn:hover {
+        text-decoration: underline;
+    }
+
+
+    // COMING SOON BADGE
+
+    .coming-soon {
+        display: inline-block;
+        background: #eee8ff;
+        color: #6535e8;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    // POPULAR ARTICLES
+
+    .popular-card {
+        background: white;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        padding: 20px;
+        height: 100%;
+        margin-top: 40px;
+    }
+
+    .popular-card h4 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 18px;
+        color: #1d1734;
+    }
+
+    .article {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid #eeeaf5;
+        color: #39334e;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .article:hover {
+        color: #6535e8;
+    }
+
+    .article:last-child {
+        border-bottom: none;
+    }
+
+
+    // DETAILS PAGE
+
+    .details-page {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .back-btn {
+        background: #eee8ff;
+        color: #6535e8;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    .details-page h2 {
+        font-weight: 700;
+        color: #21163d;
+    }
+
+    .details-page hr {
+        margin: 25px 0;
+        border-color: #ddd6ef;
+    }
+
+    .step-card {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        background: #faf8ff;
+        border-radius: 12px;
+        padding: 18px;
+        margin-top: 15px;
+    }
+
+    .step-number {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #6938ef;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .step-card h5 {
+        font-size: 15px;
+        font-weight: 700;
+        margin: 0 0 5px;
+    }
+
+    .step-card p {
+        margin: 0;
+        color: #77728a;
+        font-size: 14px;
+    }
+
+    .no-result {
+        text-align: center;
+        margin-top: 25px;
+        color: #77728a;
+    }
+
 }
 
 /* Large Laptops (16 to 17 inches) */
@@ -678,5 +1947,220 @@
     #para {
         margin-right: 900px;
     }
+
+    .search-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: white;
+        border: 1px solid #ebe8f3;
+        padding: 12px 18px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .search-box .material-icons {
+        color: #6535e8;
+    }
+
+    .search-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 14px;
+        background: transparent;
+    }
+
+
+    // SIX GUIDE CARDS
+
+    .guide-card {
+        display: flex;
+        gap: 12px;
+        background: white;
+        padding: 16px;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        min-height: 140px;
+        box-shadow: 0 3px 10px rgba(65, 40, 120, 0.06);
+        transition: 0.3s;
+    }
+
+    .guide-card:hover {
+        transform: translateY(-4px);
+        border-color: #bda8ff;
+        box-shadow: 0 8px 20px rgba(101, 53, 232, 0.12);
+    }
+
+    .guide-icon {
+        flex-shrink: 0;
+        width: 50px;
+        height: 50px;
+        background: #eee8ff;
+        color: #6635ed;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .guide-icon .material-icons {
+        font-size: 28px;
+    }
+
+    .guide-info h5 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #1d1734;
+        margin-bottom: 7px;
+    }
+
+    .guide-info p {
+        font-size: 12px;
+        color: #77728a;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+
+    // READ GUIDE BUTTON
+
+    .read-btn {
+        border: none;
+        background: transparent;
+        color: #6535e8;
+        padding: 0;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .read-btn:hover {
+        text-decoration: underline;
+    }
+
+
+    // COMING SOON BADGE
+
+    .coming-soon {
+        display: inline-block;
+        background: #eee8ff;
+        color: #6535e8;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    // POPULAR ARTICLES
+
+    .popular-card {
+        background: white;
+        border: 1px solid #ebe8f3;
+        border-radius: 14px;
+        padding: 20px;
+        height: 100%;
+        margin-top: 40px;
+    }
+
+    .popular-card h4 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 18px;
+        color: #1d1734;
+    }
+
+    .article {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid #eeeaf5;
+        color: #39334e;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .article:hover {
+        color: #6535e8;
+    }
+
+    .article:last-child {
+        border-bottom: none;
+    }
+
+
+    // DETAILS PAGE
+
+    .details-page {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .back-btn {
+        background: #eee8ff;
+        color: #6535e8;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    .details-page h2 {
+        font-weight: 700;
+        color: #21163d;
+    }
+
+    .details-page hr {
+        margin: 25px 0;
+        border-color: #ddd6ef;
+    }
+
+    .step-card {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        background: #faf8ff;
+        border-radius: 12px;
+        padding: 18px;
+        margin-top: 15px;
+    }
+
+    .step-number {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #6938ef;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .step-card h5 {
+        font-size: 15px;
+        font-weight: 700;
+        margin: 0 0 5px;
+    }
+
+    .step-card p {
+        margin: 0;
+        color: #77728a;
+        font-size: 14px;
+    }
+
+    .no-result {
+        text-align: center;
+        margin-top: 25px;
+        color: #77728a;
+    }
+
 
 }

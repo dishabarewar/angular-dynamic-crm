@@ -11,16 +11,12 @@
 @include mat.core();
 
 // Define the theme object.
-$Dashboard-theme: mat.define-theme((
-  color: (
-    theme-type: light,
-    primary: mat.$azure-palette,
-    tertiary: mat.$blue-palette,
-  ),
-  density: (
-    scale: 0,
-  )
-));
+$Dashboard-theme: mat.define-theme((color: (theme-type: light,
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+      ),
+      density: (scale: 0,
+      )));
 
 // Include theme styles for core and each component used in your app.
 // Alternatively, you can import and @include the theme mixins for each component
@@ -41,57 +37,125 @@ $Dashboard-theme: mat.define-theme((
 /* Bootstrap aur Material form conflict fix */
 
 // in sett tab in notif sett it handle space betwn checkbox and text 
-.mat-mdc-checkbox .mdc-form-field--align-end > label {
-  margin-left: 0 ;
-  margin-right: 0 ;
+.mat-mdc-checkbox .mdc-form-field--align-end>label {
+  margin-left: 0;
+  margin-right: 0;
 }
 
 // workspace page css 
 
- .billing-list-item {
-    height: auto !important;
- }
+.billing-list-item {
+  height: auto !important;
+}
 
 
-.plan-icon{
+.plan-icon {
   display: flex;
   justify-content: center;
   // align-items: center;
   margin: 0 !important;
   padding: 0 !important;
-  
-  mat-icon{
-  color: oklch(37.3% .034 259.733) !important; 
-  margin: 0 !important;
-  padding: 0 !important;
- }
+
+  mat-icon {
+    color: oklch(37.3% .034 259.733) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
 }
 
 .card-body-content {
-    padding: 24px !important;
+  padding: 24px !important;
 
-    .price-tag {
-      font-size: 13px;
-      color: #64748b;
-      margin-bottom: 8px;
-    }
-
-    // --- CHANGE HERE: Ensure title is solid dark text ---
-    .addon-title, mat-card-title {
-      font-size: 15px !important;
-      font-weight: 600 !important;
-      color: #0f172a !important; // Crisp dark color
-      margin-bottom: 8px !important;
-    }
-
-    .addon-description {
-      font-size: 13px;
-      color: #475569;
-      line-height: 1.5;
-      margin: 0;
-    }
+  .price-tag {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 8px;
   }
 
- 
-html, body { height: 100%; }
-body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+  // --- CHANGE HERE: Ensure title is solid dark text ---
+  .addon-title,
+  mat-card-title {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #0f172a !important; // Crisp dark color
+    margin-bottom: 8px !important;
+  }
+
+  .addon-description {
+    font-size: 13px;
+    color: #475569;
+    line-height: 1.5;
+    margin: 0;
+  }
+}
+
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+
+/* ===================================
+   PROFILE PAGE DARK MODE
+=================================== */
+
+body.dark-theme {
+
+  .profile-container {
+    background-color: #121826 !important;
+    color: #ffffff !important;
+  }
+
+  .profile-card,
+  .preferences-card {
+    background-color: #1e293b !important;
+    color: #ffffff !important;
+    border: 1px solid #334155 !important;
+  }
+
+  .profile-container h1,
+  .profile-container h2,
+  .profile-container h3,
+  .profile-container h4,
+  .profile-container h5,
+  .profile-container h6 {
+    color: #ffffff !important;
+  }
+
+  .profile-container p,
+  .profile-container label,
+  .profile-container .subtitle {
+    color: #cbd5e1 !important;
+  }
+
+  .profile-container input,
+  .profile-container textarea,
+  .profile-container select {
+    background-color: #273449 !important;
+    color: #ffffff !important;
+    border: 1px solid #475569 !important;
+  }
+
+  .profile-container input::placeholder,
+  .profile-container textarea::placeholder {
+    color: #94a3b8 !important;
+  }
+
+  .profile-container input:disabled,
+  .profile-container textarea:disabled {
+    background-color: #273449 !important;
+    color: #cbd5e1 !important;
+    opacity: 1;
+  }
+
+  .profile-container hr {
+    border-color: #475569 !important;
+  }
+
+}

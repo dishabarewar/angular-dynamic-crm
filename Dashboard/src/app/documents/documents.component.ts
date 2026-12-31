@@ -4,6 +4,8 @@ import { Component, Inject, OnInit, PLATFORM_ID } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { MatIconModule } from '@angular/material/icon';
 import { Router } from '@angular/router';
+import { CardguideComponent } from '../cardguide/cardguide.component';
+import { MatDialog } from '@angular/material/dialog';
 
 interface DocumentationCard {
   id: number;
@@ -17,7 +19,7 @@ interface DocumentationCard {
 @Component({
   selector: 'app-documents',
   standalone: true,
-  imports: [MatIconModule, CommonModule, FormsModule],
+  imports: [MatIconModule, CommonModule, FormsModule, CardguideComponent],
   templateUrl: './documents.component.html',
   styleUrl: './documents.component.scss'
 })
@@ -29,7 +31,7 @@ export class DocumentsComponent implements OnInit {
 
   searchText: string = '';
 
-  constructor(private router: Router, @Inject(PLATFORM_ID) private platformId: Object) { }
+  constructor(private router: Router, @Inject(PLATFORM_ID) private platformId: Object, private dialog: MatDialog) { }
 
   goBack() {
     this.router.navigate(['/help-s']);
@@ -158,11 +160,20 @@ export class DocumentsComponent implements OnInit {
     );
   }
 
-  openGuide(card: DocumentationCard): void {
+  openGuide(card: any) {
 
-    if (card.status === 'Available') {
-      this.selectedCard = card;
-    }
+    this.dialog.open(CardguideComponent, {
+
+      width: '700px',
+
+      maxWidth: '95vw',
+
+      maxHeight: '85vh',
+
+      data: card
+
+    });
+
   }
 
   backToCards(): void {

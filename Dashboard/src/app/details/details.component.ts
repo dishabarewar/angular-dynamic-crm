@@ -9,13 +9,14 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatButtonModule } from '@angular/material/button';
 import { SelectionModel } from '@angular/cdk/collections';
 import { FormsModule } from '@angular/forms';
+import { RouterLinkWithHref } from '@angular/router';
 
 type FilterName = 'Status' | 'Region' | 'Costs';
 
 @Component({
   selector: 'app-details',
   standalone: true,
-  imports: [MatTableModule, MatPaginatorModule, MatCheckboxModule,FormsModule, MatIconModule, CommonModule, MatInputModule, MatFormFieldModule, MatButtonModule],
+  imports: [MatTableModule, MatPaginatorModule, MatCheckboxModule, FormsModule, MatIconModule, CommonModule, MatInputModule, MatFormFieldModule, MatButtonModule],
   templateUrl: './details.component.html',
   styleUrl: './details.component.scss'
 })
@@ -31,16 +32,22 @@ export class DetailsComponent implements AfterViewInit {
     Region: string;
     Costs: string;
   } = {
-    Status: '',
-    Region: '',
-    Costs: ''
-  };
+      Status: '',
+      Region: '',
+      Costs: ''
+    };
 
   filterOptions: Record<FilterName, string[]> = {
-    Status: ['Active', 'Inactive', 'Pending'],
+    Status: ['Live', 'Inactive', 'Archived'],
     Region: ['US-West', 'US-East', 'EU-West', 'Asia'],
     Costs: ['Low', 'Medium', 'High']
   };
+
+  showviewPopup = false;
+
+  openViewPopup() {
+   this.showviewPopup=!this.showviewPopup;
+  }
 
   openFilter(filter: FilterName): void {
     this.selectedFilter = filter;
@@ -51,31 +58,28 @@ export class DetailsComponent implements AfterViewInit {
     if (!this.selectedFilter || !this.draftValue) {
       return;
     }
-
     this.activeFilters[this.selectedFilter] = this.draftValue;
+    this.applyTableFilters();
+
     this.selectedFilter = null;
     this.draftValue = '';
   }
 
   removeFilter(filter: FilterName): void {
     this.activeFilters[filter] = '';
+    this.applyTableFilters();
   }
 
-  clearFilters(): void {
-    this.activeFilters = {
-      Status: '',
-      Region: '',
-      Costs: ''
-    };
-
-    this.selectedFilter = null;
-    this.draftValue = '';
+  clearFilter(): void {
+    this.activeFilters.Status = "";
+    this.activeFilters.Region = "";
+    this.activeFilters.Costs = "";
   }
-
 
   displayedColumns: string[] = ['select', 'owner', 'status', 'costs', 'region', 'stability', 'lastEdited'];
   dataSource = new MatTableDataSource<PeriodicElement>(ELEMENT_DATA);
 
+  searchText = '';
   selection = new SelectionModel<PeriodicElement>(true, []);
 
   // Check all selected or not
@@ -105,6 +109,15 @@ export class DetailsComponent implements AfterViewInit {
     this.selection.clear();
   }
 
+  deleteSelected(): void {
+    const selectedRows = this.selection.selected;
+    this.dataSource.data = this.dataSource.data.filter(
+      row => !selectedRows.includes(row)
+    );
+    this.selection.clear();
+  }
+
+  // ACCESS OF PAGE MAT PAGINATOR
   @ViewChild(MatPaginator) paginator!: MatPaginator;
 
   ngAfterViewInit() {
@@ -116,7 +129,38 @@ export class DetailsComponent implements AfterViewInit {
 
     this.dataSource.filter = filterValue.trim().toLowerCase();
   }
+  applyTableFilters(): void {
 
+    this.dataSource.filterPredicate =
+      (data: PeriodicElement, filter: string) => {
+
+        const statusMatch =
+          !this.activeFilters.Status ||
+          data.status.toLowerCase() ===
+          this.activeFilters.Status.toLowerCase();
+
+        const regionMatch =
+          !this.activeFilters.Region ||
+          data.region.toLowerCase().includes(
+            this.activeFilters.Region.toLowerCase()
+          );
+
+        const ownerMatch =
+          !this.searchText ||
+          data.owner.toLowerCase().includes(this.searchText);
+
+        return statusMatch && regionMatch && ownerMatch;
+      };
+
+    this.dataSource.filter = JSON.stringify({
+      status: this.activeFilters.Status,
+      region: this.activeFilters.Region,
+      costs: this.activeFilters.Costs,
+      search: this.searchText
+    });
+
+    this.dataSource.paginator?.firstPage();
+  }
 
 }
 

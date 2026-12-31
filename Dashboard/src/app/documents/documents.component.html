@@ -20,22 +20,19 @@
 
     <div class="row">
         <div class="col-lg-12 col-md-12 col-12">
-            <div *ngIf="!selectedCard">
                 <div class="search-box">
                     <span class="material-icons">
                         search
                     </span>
                     <input type="text" placeholder="Search documentation..." [(ngModel)]="searchText">
-
                 </div>
-            </div>
         </div>
 
         <div class="row">
 
             <!-- LEFT SIDE : SIX CARDS -->
 
-            <div class="col-lg-8 col-md-12">
+            <div class="col-lg-12 col-md-12">
 
                 <div class="row g-3">
 
@@ -88,7 +85,7 @@
 
             <!-- RIGHT SIDE : POPULAR ARTICLES -->
 
-            <div class="col-lg-4 col-md-12">
+            <div class="col-lg-12 col-md-12">
 
                 <div class="popular-card">
 
@@ -135,7 +132,7 @@
 
     <!-- CARD DETAILS PAGE -->
 
-    <div class="details-page" *ngIf="selectedCard as guide">
+    <!-- <div class="details-page" *ngIf="selectedCard as guide">
 
         <button class="back-btn" (click)="backToCards()">
             ← Back to Documentation
@@ -168,6 +165,6 @@
 
         </div>
 
-    </div>
+    </div> -->
 
 </div>

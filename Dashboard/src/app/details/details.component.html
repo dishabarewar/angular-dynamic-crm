@@ -13,8 +13,139 @@
                     <mat-label>Search by owner....</mat-label>
                     <input matInput (keyup)="applyFilter($event)" #input>
                 </mat-form-field>
-                <div class="mat-shadow-2">
 
+                <div class="filter-container">
+
+                    <!-- Status Filter -->
+                    <button class="filter-btn" (click)="openFilter('Status')">
+
+                        <span class="filter-icon">☷</span>
+                        Status
+
+                        <div *ngIf="activeFilters.Status">
+                            <span class="active-value">
+                                {{ activeFilters.Status }}
+                            </span>
+                            <span class="close-icon" (click)="removeFilter('Status'); $event.stopPropagation()">
+                                ×
+                            </span>
+                        </div>
+
+                    </button>
+
+
+                    <!-- Region Filter -->
+                    <button class="filter-btn" (click)="openFilter('Region')">
+
+                        <span class="filter-icon">🌐</span>
+                        Region
+
+                        <ng-container *ngIf="activeFilters.Region">
+                            <span class="active-value">
+                                {{ activeFilters.Region }}
+                            </span>
+                            <span class="close-icon" (click)="removeFilter('Region'); $event.stopPropagation()">
+                                ×
+                            </span>
+                        </ng-container>
+
+                    </button>
+
+
+                    <!-- Costs Filter -->
+                    <button class="filter-btn" (click)="openFilter('Costs')">
+
+                        <span class="filter-icon">$</span>
+                        Costs
+
+                        <ng-container *ngIf="activeFilters.Costs">
+                            <span class="active-value">
+                                {{ activeFilters.Costs }}
+                            </span>
+                            <span class="close-icon" (click)="removeFilter('Costs'); $event.stopPropagation()">
+                                ×
+                            </span>
+                        </ng-container>
+
+                    </button>
+
+                    <!-- Clear Filters -->
+                    <button class="clear-btn" (click)="clearFilter()"
+                        *ngIf="activeFilters.Status || activeFilters.Region || activeFilters.Costs">
+                        Clear filters
+                    </button>
+
+
+                    <!-- Filter Popup -->
+                    <div class="filter-popup" *ngIf="selectedFilter">
+
+                        <h3>Filter by {{ selectedFilter }}</h3>
+
+                        <select class="filter-select" [(ngModel)]="draftValue">
+
+                            <option value="" disabled>Select{{ selectedFilter }}</option>
+
+                            <option *ngFor="let option of filterOptions[selectedFilter]" [value]="option">
+                                {{ option }}
+
+                            </option>
+
+                        </select>
+
+                        <button class="apply-btn" (click)="applyOverviewFilter()"
+                            [disabled]="!draftValue">Apply</button>
+
+                    </div>
+
+                </div>
+
+                <div class="view-container">
+                    <button class="view-btn" (click)="openViewPopup()">
+                        <mat-icon>view_column</mat-icon>
+                        View
+                    </button>
+                    <!-- 
+                    POPUP OF VIEW BUTTON -->
+                    <div class="view-popup" *ngIf="showviewPopup">
+                        <h4>Display properties</h4>
+                        <hr id="hr">
+                        <div class="view-options">
+                            <label>
+                                <input type="checkbox" checked>
+                                Owner
+                            </label>
+
+                            <label>
+                                <input type="checkbox" checked>
+                                Status
+                            </label>
+
+                            <label>
+                                <input type="checkbox" checked>
+                                Costs
+                            </label>
+
+                            <label>
+                                <input type="checkbox" checked>
+                                Region
+                            </label>
+
+                            <label>
+                                <input type="checkbox" checked>
+                                Stability
+                            </label>
+
+                            <label>
+                                <input type="checkbox" checked>
+                                Last Edited
+                            </label>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="mat-shadow-2">
                     <table mat-table [dataSource]="dataSource">
 
                         <ng-container matColumnDef="select">
@@ -35,100 +166,6 @@
 
                             </td>
                         </ng-container>
-
-
-                        <div class="filter-container">
-
-                            <!-- Status Filter -->
-                            <button class="filter-btn" (click)="openFilter('Status')">
-
-                                <span class="filter-icon">☷</span>
-                                Status
-
-                                <ng-container *ngIf="activeFilters.Status">
-                                    <span class="divider"></span>
-                                    <span class="active-value">
-                                        {{ activeFilters.Status }}
-                                    </span>
-                                    <span class="close-icon" (click)="removeFilter('Status'); $event.stopPropagation()">
-                                        ×
-                                    </span>
-                                </ng-container>
-
-                            </button>
-
-
-                            <!-- Region Filter -->
-                            <button class="filter-btn" (click)="openFilter('Region')">
-
-                                <span class="filter-icon">🌐</span>
-                                Region
-
-                                <ng-container *ngIf="activeFilters.Region">
-                                    <span class="divider"></span>
-                                    <span class="active-value">
-                                        {{ activeFilters.Region }}
-                                    </span>
-                                    <span class="close-icon" (click)="removeFilter('Region'); $event.stopPropagation()">
-                                        ×
-                                    </span>
-                                </ng-container>
-
-                            </button>
-
-
-                            <!-- Costs Filter -->
-                            <button class="filter-btn" (click)="openFilter('Costs')">
-
-                                <span class="filter-icon">$</span>
-                                Costs
-
-                                <ng-container *ngIf="activeFilters.Costs">
-                                    <span class="divider"></span>
-                                    <span class="active-value">
-                                        {{ activeFilters.Costs }}
-                                    </span>
-                                    <span class="close-icon" (click)="removeFilter('Costs'); $event.stopPropagation()">
-                                        ×
-                                    </span>
-                                </ng-container>
-
-                            </button>
-
-
-                            <!-- Clear Filters -->
-                            <button class="clear-btn"
-                                *ngIf="activeFilters.Status || activeFilters.Region || activeFilters.Costs"
-                                (click)="clearFilters()">
-
-                                Clear filters
-
-                            </button>
-
-
-                            <!-- Filter Popup -->
-                            <div class="filter-popup" *ngIf="selectedFilter">
-
-                                <h3>Filter by {{ selectedFilter }}</h3>
-
-                                <select class="filter-select" [(ngModel)]="draftValue">
-
-                                    <option value="" disabled>Select {{ selectedFilter }}</option>
-
-                                    <option *ngFor="let option of filterOptions[selectedFilter]" [value]="option">
-
-                                        {{ option }}
-
-                                    </option>
-
-                                </select>
-
-                                <button class="apply-btn" (click)="applyOverviewFilter()" [disabled]="!draftValue">Apply</button>
-
-                            </div>
-
-                        </div>
-
 
                         <ng-container matColumnDef="owner">
                             <th mat-header-cell *matHeaderCellDef>Owner</th>
@@ -201,7 +238,7 @@
                             Edit E
                         </button>|
 
-                        <button mat-button color="warn">
+                        <button mat-button color="warn" (click)="deleteSelected()">
                             Delete D
                         </button>|
 
